@@ -36,8 +36,8 @@ importers:
         specifier: 25.19.0
         version: 25.19.0
       resend:
-        specifier: 6.43.1
-        version: 6.43.1
+        specifier: 6.43.2
+        version: 6.43.2
       ts-jest:
         specifier: 29.4.15
         version: 29.4.15(@babel/core@7.29.17)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.29.17))(jest-util@29.7.0)(jest@29.7.0(@types/node@24.19.4)(ts-node@10.9.2(@types/node@24.19.4)(typescript@6.0.3)))(typescript@6.0.3)
@@ -3050,8 +3050,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  resend@6.43.1:
-    resolution: {integrity: sha512-FQ1x2fTWXM6QBwJmui6ag9w4Fvy7Vfo8kwQGoLVrBZGGInr4t4IcxLdtQf6wTB+HS7VncWnoWpfcGe5waU1pxw==}
+  resend@6.43.2:
+    resolution: {integrity: sha512-6p5d378EKr3oe2dmtwszFv0kWp3+dOlN61ztcxkdPyTF60h/AQ29k3HE4goSdzhgZjtsf9915UvpWaPHPOrNLQ==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -7356,7 +7356,7 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  resend@6.43.1:
+  resend@6.43.2:
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
