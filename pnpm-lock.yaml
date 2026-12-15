@@ -21,8 +21,8 @@ importers:
         specifier: 12.19.0
         version: 12.19.0
       firebase-tools:
-        specifier: 15.39.0
-        version: 15.39.0(@types/node@24.19.5)(bare-buffer@3.7.4)
+        specifier: 15.40.0
+        version: 15.40.0(@types/node@24.19.5)(bare-buffer@3.7.4)
       husky:
         specifier: 9.1.7
         version: 9.1.7
@@ -1788,8 +1788,8 @@ packages:
     resolution: {integrity: sha512-PpOwAdQ/YlXQ2vj8a3h8IipDuYRi3wceVQQGYWxNINccq40Anw7BlsEXCMbt1Zt+OLA6Fq9suIpIWD0OsnISlw==}
     engines: {node: '>=8'}
 
-  firebase-tools@15.39.0:
-    resolution: {integrity: sha512-1bCRGT/oAt/NI3ltPJaTFe0PjEx/ZvE54Icac9f2IO4n8rD6bfwaIeHfgpC3xOTIcrJignNaBogjo9WQE0czzA==}
+  firebase-tools@15.40.0:
+    resolution: {integrity: sha512-YOHwivt7q15UIkMW219ux1DBaUTXOaK9A7agzJpxhTokiHI+KT0zdhix/4rcDVzAkQq2YRfcA5syURiFGHM4Ew==}
     engines: {node: '>=20.0.0 || >=22.0.0 || >=24.0.0'}
     hasBin: true
 
@@ -5776,7 +5776,7 @@ snapshots:
       locate-path: 5.0.0
       path-exists: 4.0.0
 
-  firebase-tools@15.39.0(@types/node@24.19.5)(bare-buffer@3.7.4):
+  firebase-tools@15.40.0(@types/node@24.19.5)(bare-buffer@3.7.4):
     dependencies:
       '@electric-sql/pglite': 0.3.16
       '@electric-sql/pglite-tools': 0.2.21(@electric-sql/pglite@0.3.16)
