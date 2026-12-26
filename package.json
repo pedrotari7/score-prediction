@@ -24,7 +24,7 @@
     "nodemailer": "9.0.5",
     "puppeteer": "25.19.0",
     "resend": "6.51.2",
-    "ts-jest": "29.4.15",
+    "ts-jest": "29.4.16",
     "ts-node": "10.9.2",
     "typescript": "6.0.3"
   }
